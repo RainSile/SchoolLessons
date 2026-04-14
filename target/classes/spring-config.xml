@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context.xsd">
+
+    <!--
+    <bean id="book1" class="com.javaee.reflection.Book">
+        <property name="title" value="Spring in Action"/>
+        <property name="author" value="Craig Walls"/>
+        <property name="price" value="69.00"/>
+        <property name="press" value="Manning"/>
+    </bean>
+
+    <bean id="book2" class="com.javaee.reflection.Book">
+        <property name="title" value="Effective Java"/>
+        <property name="author" value="Joshua Bloch"/>
+        <property name="price" value="88.00"/>
+        <property name="press" value="Addison-Wesley"/>
+    </bean>
+
+    <bean id="chineseGreeting" class="com.javaee.ioc.xml.ChineseGreeting"/>
+    <bean id="englishGreeting" class="com.javaee.ioc.xml.EnglishGreeting"/>
+    <bean id="cantoneseGreeting" class="com.javaee.ioc.xml.CantoneseGreeting"/>
+
+    <bean id="robot" class="com.javaee.ioc.xml.Robot">
+        <property name="greeting" ref="cantoneseGreeting"/>
+    </bean>
+    -->
+
+</beans>

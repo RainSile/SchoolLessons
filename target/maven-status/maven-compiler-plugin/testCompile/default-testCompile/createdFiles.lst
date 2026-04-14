@@ -1,0 +1,3 @@
+com\javaee\AppTest.class
+com\javaee\ioc\annotation\CarBeanTest.class
+com\javaee\ioc\javaconfig\JavaConfigBeanTest.class
