@@ -1,0 +1,7 @@
+﻿server:
+  port: 8001
+
+global-config:
+  website-name: LingHang Invoice System
+  domain: www.dev123.com
+  version: dev-v1.0.0

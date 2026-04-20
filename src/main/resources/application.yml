@@ -1,0 +1,18 @@
+server:
+  port: 8081
+
+spring:
+  profiles:
+    active: prod
+
+file:
+  upload:
+    basePath: /Users/upload/ch06
+
+app:
+  name: Spring Boot Starter
+  version: "1.0"
+  languages:
+    - Java
+    - Python
+    - C++

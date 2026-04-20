@@ -1,0 +1,7 @@
+﻿server:
+  port: 8003
+
+global-config:
+  website-name: LingHang Invoice System
+  domain: www.linghang.com
+  version: prod-v1.0.0

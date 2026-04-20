@@ -1,0 +1,47 @@
+{
+  "groups": [
+    {
+      "name": "app",
+      "type": "com.javaee.ch06.config.AppConfig",
+      "sourceType": "com.javaee.ch06.config.AppConfig"
+    },
+    {
+      "name": "global-config",
+      "type": "com.javaee.ch06.config.GlobalConfig",
+      "sourceType": "com.javaee.ch06.config.GlobalConfig"
+    }
+  ],
+  "properties": [
+    {
+      "name": "app.languages",
+      "type": "java.util.List<java.lang.String>",
+      "sourceType": "com.javaee.ch06.config.AppConfig"
+    },
+    {
+      "name": "app.name",
+      "type": "java.lang.String",
+      "sourceType": "com.javaee.ch06.config.AppConfig"
+    },
+    {
+      "name": "app.version",
+      "type": "java.lang.String",
+      "sourceType": "com.javaee.ch06.config.AppConfig"
+    },
+    {
+      "name": "global-config.domain",
+      "type": "java.lang.String",
+      "sourceType": "com.javaee.ch06.config.GlobalConfig"
+    },
+    {
+      "name": "global-config.version",
+      "type": "java.lang.String",
+      "sourceType": "com.javaee.ch06.config.GlobalConfig"
+    },
+    {
+      "name": "global-config.website-name",
+      "type": "java.lang.String",
+      "sourceType": "com.javaee.ch06.config.GlobalConfig"
+    }
+  ],
+  "hints": []
+}

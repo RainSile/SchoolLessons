@@ -1,0 +1,7 @@
+﻿server:
+  port: 8002
+
+global-config:
+  website-name: LingHang Invoice System
+  domain: www.test123.com
+  version: test-v1.0.0
