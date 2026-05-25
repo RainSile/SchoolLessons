@@ -1,0 +1,31 @@
+package com.javaee.ch11.web.dto.user;
+
+
+import lombok.*;
+import java.util.*;
+
+/**
+ * <p>
+ * 系统用户表
+ * </p>
+ *
+ * @author author
+ * @since 2025-11-21
+ */
+@Data
+public class UserQueryDto{
+
+
+    private String username;
+ 
+    private String password;
+ 
+    private String email;
+ 
+    private String mobilePhone;
+
+    private Integer status;
+ 
+    private String remark;
+
+}

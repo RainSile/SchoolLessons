@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>部门管理</title>
+    <!-- 引入样式 -->
+    <link rel="stylesheet" href="//unpkg.com/element-plus/dist/index.css" />
+    <link rel="stylesheet" href="/site/css/admin.css" />
+    <!-- 引入 Vue 和 Element Plus -->
+    <script src="//unpkg.com/vue@3"></script>
+    <script src="//unpkg.com/element-plus"></script>
+    <script src="//unpkg.com/axios/dist/axios.min.js"></script>
+</head>
+<body>
+    <div id="app" class="admin-container">
+        <dept-manager></dept-manager>
+    </div>
+
+    <!-- 导入组件 -->
+    <script type="module">
+        import DeptManager from '/site/js/system/dept/DeptManager.js';
+
+        const { createApp } = Vue;
+
+        const app = createApp({
+            components: {
+                DeptManager
+            }
+        });
+
+        app.use(ElementPlus);
+        app.mount('#app');
+    </script>
+</body>
+</html>
